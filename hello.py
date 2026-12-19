@@ -1,5 +1,9 @@
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
+
+
 def main():
-    print("Hello, GitHub!")
+    print(greet("GitHub"))
 
 
 if __name__ == "__main__":
